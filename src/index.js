@@ -49,6 +49,12 @@ app.get("/", function (req, res) {
 });
 
 
+//health check endpoint
+app.get("/health", function (req, res) {
+    res.status(200).json({ status: "ok" });
+});
+
+
 //set app to listen on port 3000
 app.listen(3000, function () {
     console.log("server is running on port http://localhost:" + port);
